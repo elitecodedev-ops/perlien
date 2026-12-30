@@ -19,12 +19,12 @@
   <img src="preview.webp" alt="Perlien en un escritorio de Windows" width="900">
 </p>
 
-## ✦ Novedades de la 0.4
+## ✦ Novedades de la 0.6
 
-- **Actualizaciones automáticas**: Perlien te avisa cuando hay una versión nueva y se actualiza con un clic.
-- **Widget de música** con carátula y controles (Spotify, YouTube y más).
-- **Clima en el reloj** y **monitor del PC** (CPU, RAM y batería).
-- **Tema Cristal** estilo Mac y **editor para crear tu propio tema**.
+- **Dock**: reemplaza la barra de Windows si tú quieres. Cuatro formas: repisa, islas, riel y línea. Viene apagado y se vuelve transparente mientras usas una ventana.
+- **Cuidados**: una mascota te recuerda tomar agua, estirar o descansar la vista.
+- **Pomodoro** conectado con tus notas y **cuenta regresiva** para tus fechas.
+- **Temas para compartir**: un archivo con tus colores, sin tus fotos ni tus notas.
 
 ## ✦ Qué hace
 
@@ -35,6 +35,8 @@
 - **Música**: lo que suena en el PC, con carátula, pausa y cambio de canción desde el escritorio.
 - **Reloj con clima**: la hora, la fecha y la temperatura de tu ciudad.
 - **Monitor del PC**: uso de CPU, RAM y batería en vivo.
+- **Dock** con tus apps, bandeja para archivos, lo último que copiaste, volumen, brillo, red y batería.
+- **Cuidados, Pomodoro y cuenta regresiva**: recordatorios con una mascota y tiempo de enfoque en el escritorio.
 - **Texto libre** y **fondo de pantalla** propio.
 - **Estilos**: Cristal (estilo Mac), Grafito, Arena, Bruma y Perla, o **tu propio tema** con tus colores, transparencia y esquinas.
 - **Se actualiza sola**: cuando sale una versión nueva, te avisa y se instala con un clic.
@@ -64,6 +66,8 @@ Desde la 0.4 ya no tienes que hacer esto: Perlien te avisa y se actualiza sola.
 | Guardar y volver al escritorio | **✓ Listo** |
 | Mover el panel o la barra del editor | Arrástralos desde su título |
 | Agregar música, clima o monitor | En el editor: **Widgets → Música / Monitor del PC**. Para el clima, clic en el reloj → **Mostrar el clima** |
+| Prender el dock | En el editor: **Dock** |
+| Volver a la barra de Windows | **Ctrl + Alt + B** |
 | Cambiar el estilo o crear mi tema | En el editor: **Estilo → Tu tema** |
 | Buscar actualizaciones | Clic derecho en el ícono de Perlien → **Buscar actualizaciones** |
 | Que no arranque con Windows | Clic derecho en el ícono de Perlien → **Iniciar con Windows** |
